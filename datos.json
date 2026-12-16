@@ -1,5 +1,38 @@
 {
-    "clientes": [],
-    "motocicletas": [],
-    "ordenes": []
+    "clientes": [
+        {
+            "nombre": "carlos perez",
+            "cedula": "1098765432",
+            "celular": "3001234567"
+        },
+        {
+            "nombre": "calos",
+            "cedula": "456644664",
+            "celular": "354554"
+        }
+    ],
+    "motocicletas": [
+        {
+            "placa": "ABC12D",
+            "marca": "yamaha",
+            "modelo": "FZ 2.0",
+            "kilometraje": 15000,
+            "cedula_cliente": "1098765432"
+        },
+        {
+            "placa": "AFD12D",
+            "marca": "suzuki",
+            "modelo": "2021",
+            "kilometraje": 4566854,
+            "cedula_cliente": "456644664"
+        }
+    ],
+    "ordenes": [
+        {
+            "numero": 1,
+            "placa": "ABC12D",
+            "problema": "cambio de aceite y revision de frenos",
+            "estado": "recibida"
+        }
+    ]
 }
