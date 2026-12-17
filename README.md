@@ -36,7 +36,28 @@
 8. Ver reportes.
 9. Controlar qué puede hacer cada usuario.
 
----
+## Product Backlog priorizado
+
+**HU** = Historia de Usuario.
+
+### Resumen
+
+| HU | Nombre | Épica | Prioridad | Puntos |
+|---|---|---|---|---|
+| HU1 | Registrar cliente y moto | Clientes y motos | Alta | 5 |
+| HU2 | Abrir orden de servicio | Órdenes de servicio | Alta | 3 |
+| HU3 | Buscar estado por placa | Órdenes de servicio | Alta | 2 |
+| HU4 | Asignar mecánico | Órdenes de servicio | Media | 2 |
+| HU5 | Cambiar estado | Órdenes de servicio | Media | 3 |
+| HU6 | Agregar repuestos y mano de obra | Cobros | Media | 3 |
+| HU7 | Calcular el total | Cobros | Media | 2 |
+| HU8 | Ver historial de una moto | Historial y reportes | Media | 3 |
+| HU11 | Permisos por usuario | Usuarios y permisos | Media | 5 |
+| HU9 | Reporte diario | Historial y reportes | Baja | 3 |
+| HU10 | Motos demoradas | Historial y reportes | Baja | 2 |
+
+La prioridad alta corresponde a lo que Don Hernán pidió primero: registrar al cliente con su moto, abrir la orden y saber su estado buscando por placa.
+
 
 ## Gestión del Sprint 1 (Scrum Master - Deinner Infante)
 
