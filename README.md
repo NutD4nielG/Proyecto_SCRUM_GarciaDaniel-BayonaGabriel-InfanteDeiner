@@ -145,6 +145,53 @@ La prioridad alta corresponde a lo que Don Hernán pidió primero: registrar al 
 
 - Suma los repuestos (cantidad × precio) y la mano de obra.
 
+### Épica 4: Historial y reportes
+
+#### HU8. Ver historial de una moto
+
+**Como** Don Hernán **quiero** ver el historial de una placa **para** saber qué se le ha hecho a la moto.
+
+**Prioridad:** media | **Estimación:** 3 puntos
+
+**Criterios de aceptación:**
+
+- Muestra todas las visitas de la moto y qué se le hizo en cada una.
+
+#### HU9. Reporte diario
+
+**Como** Don Hernán **quiero** un reporte diario **para** saber cómo cerró el día.
+
+**Prioridad:** baja | **Estimación:** 3 puntos
+
+**Criterios de aceptación:**
+
+- Guarda la fecha en que la moto entra y la fecha en que se entrega.
+- Muestra cuántas motos entraron, cuántas se entregaron y cuánto se facturó.
+
+#### HU10. Motos demoradas
+
+**Como** Don Hernán **quiero** ver las motos demoradas **para** saber cuáles no están listas.
+
+**Prioridad:** baja | **Estimación:** 2 puntos
+
+**Criterios de aceptación:**
+
+- Lista las motos que llevan más de tres días en el taller sin estar listas.
+
+### Épica 5: Usuarios y permisos
+
+#### HU11. Permisos por usuario
+
+**Como** Don Hernán **quiero** que cada persona haga solo lo que le corresponde **para** que la plata y los reportes solo los vea yo.
+
+**Prioridad:** media | **Estimación:** 5 puntos
+
+**Criterios de aceptación:**
+
+- Laura registra clientes, motos y órdenes.
+- Los mecánicos solo cambian el estado de sus motos asignadas.
+- Solo Don Hernán ve la plata y los reportes.
+
 ## Gestión del Sprint 1 (Scrum Master - Deinner Infante)
 
 ### Objetivo del Sprint 1 (Sprint Goal)
