@@ -58,6 +58,49 @@
 
 La prioridad alta corresponde a lo que Don Hernán pidió primero: registrar al cliente con su moto, abrir la orden y saber su estado buscando por placa.
 
+### Épica 1: Clientes y motos
+
+#### HU1. Registrar cliente y moto
+
+**Como** Laura **quiero** registrar un cliente con su moto **para** no depender del cuaderno.
+
+**Prioridad:** alta | **Estimación:** 5 puntos
+
+**Criterios de aceptación:**
+
+- Pide nombre, cédula y celular del cliente, y placa, marca, modelo y kilometraje de la moto.
+- Solo acepta placas con tres letras, dos números y una letra, como ABC12D.
+- No permite registrar dos veces la misma placa.
+- Si hay un error, muestra un mensaje claro.
+- Funciona sin internet.
+- Conserva la información al cerrar el programa.
+
+### Épica 2: Órdenes de servicio
+
+#### HU2. Abrir orden de servicio
+
+**Como** Laura **quiero** abrir una orden **para** dejar registrado qué le pasa a la moto.
+
+**Prioridad:** alta | **Estimación:** 3 puntos
+
+**Criterios de aceptación:**
+
+- Pide la placa y el problema que presenta la moto.
+- La orden queda en estado "recibida".
+- Si la placa no está registrada, avisa con un mensaje claro.
+- Conserva la orden al cerrar el programa.
+
+#### HU3. Buscar estado por placa
+
+**Como** Laura **quiero** buscar una moto por placa **para** decirle al cliente en qué estado va.
+
+**Prioridad:** alta | **Estimación:** 2 puntos
+
+**Criterios de aceptación:**
+
+- Muestra el estado actual de la moto.
+- Si la placa no existe, avisa con un mensaje claro.
+
 
 ## Gestión del Sprint 1 (Scrum Master - Deinner Infante)
 
