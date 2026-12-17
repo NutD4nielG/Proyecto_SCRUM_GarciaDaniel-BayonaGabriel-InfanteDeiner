@@ -55,8 +55,9 @@
 | HU11 | Permisos por usuario | Usuarios y permisos | Media | 5 |
 | HU9 | Reporte diario | Historial y reportes | Baja | 3 |
 | HU10 | Motos demoradas | Historial y reportes | Baja | 2 |
+| HU12 | Ver celular cuando la moto esté lista (agregada en el refinamiento) | Órdenes de servicio | Alta | 2 |
 
-La prioridad alta corresponde a lo que Don Hernán pidió primero: registrar al cliente con su moto, abrir la orden y saber su estado buscando por placa.
+La prioridad alta de HU1, HU2 y HU3 corresponde a lo que Don Hernán pidió primero: registrar al cliente con su moto, abrir la orden y saber su estado buscando por placa. La HU12 se agregó después, en el refinamiento.
 
 ### Épica 1: Clientes y motos
 
@@ -234,10 +235,53 @@ El flujo de trabajo se organizó en tres columnas (**Por hacer**, **En progreso*
 | 6 | Consulta de placa inexistente | Placa `ZZZ99Z` | Informa que no se encontró motocicleta con esa placa | Aprobada | ![Prueba 6](evidencias/prueba_6_placa_inexistente.png) |
 | 7 | Persistencia de datos en JSON | Opción `0` (Guardar y salir) y reinicio de `main.py` | Al volver a abrir y consultar `ABC12D`, los datos persisten | Aprobada | ![Prueba 7](evidencias/prueba_7_persistencia.jpg) |
 
+---
+
+### Sprint Review
+
+| HU | ¿Aceptada? | Motivo |
+|---|---|---|
+| HU1 | Aceptada | Registra cliente y moto, rechaza placas repetidas o mal escritas y conserva los datos al cerrar. |
+| HU2 | Aceptada | Abre la orden en estado "recibida", avisa si la placa no está registrada y conserva la orden al cerrar. |
+| HU3 | Aceptada | Muestra el estado de la moto y avisa si la placa no existe. |
+
+---
+
 ### Retrospectiva del Sprint 1
 - **¿Qué funcionó bien?** La comunicación constante en el equipo, la división clara de responsabilidades entre Product Owner, Desarrollo y Scrum Master, y el uso de ramas en GitHub para evitar pérdida de código.
 - **¿Qué se puede mejorar?** Realizar las pruebas funcionales de manera más temprana durante el desarrollo para detectar detalles de formato antes del cierre del sprint.
 - **Compromiso de mejora para el Sprint 2:** Implementar las funcionalidades pendientes del backlog (asignación de mecánicos, cálculo de repuestos/mano de obra y control de roles) aplicando pruebas continuas por cada módulo terminado.
+
+## Refinamiento del Product Backlog
+
+**Solicitud de cambio de Don Hernán:** cuando una moto quede lista, quiere ver en pantalla el celular del cliente para llamarlo de una vez.
+
+**Decisión:** se agregó como HU12 en la épica Órdenes de servicio y se atenderá en el Sprint 2.
+
+#### HU12. Ver celular cuando la moto esté lista
+
+**Como** Don Hernán **quiero** ver el celular del cliente cuando su moto quede lista **para** llamarlo de una vez.
+
+**Prioridad:** alta | **Estimación:** 2 puntos
+
+**Criterios de aceptación:**
+
+- Al cambiar la moto a estado "lista", muestra el celular del cliente.
+
+**Cambio de prioridades:** HU4 y HU5 pasan de media a alta, porque para mostrar el celular primero se debe poder cambiar el estado de la moto, y cada mecánico solo cambia las que tiene asignadas.
+
+## Sprint 2
+
+**Objetivo:** que cada moto tenga un mecánico asignado, que se pueda actualizar su estado y que se vea el celular del cliente cuando esté lista.
+
+| HU | Historia | Prioridad | Puntos |
+|---|---|---|---|
+| HU4 | Asignar mecánico | Alta | 2 |
+| HU5 | Cambiar estado | Alta | 3 |
+| HU12 | Ver celular cuando la moto esté lista | Alta | 2 |
+
+**Total:** 7 puntos.
+
 
 ### 1. Tablero Kanban
 - **Inicio del Sprint:**
