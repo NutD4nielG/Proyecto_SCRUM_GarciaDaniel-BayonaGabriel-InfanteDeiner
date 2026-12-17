@@ -101,6 +101,49 @@ La prioridad alta corresponde a lo que Don Hernán pidió primero: registrar al 
 - Muestra el estado actual de la moto.
 - Si la placa no existe, avisa con un mensaje claro.
 
+#### HU4. Asignar mecánico
+
+**Como** Don Hernán **quiero** asignar un mecánico a cada orden **para** saber quién tiene cada moto.
+
+**Prioridad:** media | **Estimación:** 2 puntos
+
+**Criterios de aceptación:**
+
+- Permite elegir uno de los tres mecánicos del taller.
+
+#### HU5. Cambiar estado
+
+**Como** mecánico **quiero** cambiar el estado de mis motos **para** que se sepa cómo van.
+
+**Prioridad:** media | **Estimación:** 3 puntos
+
+**Criterios de aceptación:**
+
+- Usa los estados recibida, diagnóstico, en reparación, lista y entregada.
+- El mecánico solo puede cambiar las motos que tiene asignadas.
+
+### Épica 3: Cobros
+
+#### HU6. Agregar repuestos y mano de obra
+
+**Como** Don Hernán **quiero** agregar repuestos y mano de obra a una orden **para** saber qué cobrar.
+
+**Prioridad:** media | **Estimación:** 3 puntos
+
+**Criterios de aceptación:**
+
+- Pide el repuesto, la cantidad y el precio.
+- Pide el valor de la mano de obra.
+
+#### HU7. Calcular el total
+
+**Como** Don Hernán **quiero** que el sistema saque el total **para** saber cuánto cobrar.
+
+**Prioridad:** media | **Estimación:** 2 puntos
+
+**Criterios de aceptación:**
+
+- Suma los repuestos (cantidad × precio) y la mano de obra.
 
 ## Gestión del Sprint 1 (Scrum Master - Deinner Infante)
 
